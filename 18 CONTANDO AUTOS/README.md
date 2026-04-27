@@ -2,7 +2,7 @@
 
 Para una descripción más detallada sobre el proceso de construcción de los programas, por favor dirígete a:
 
-Mi blog: https://omes-va.com/contador-de-autos-facil-opencv-con-python/
+Mi blog: https://omes-va.com/contador-de-autos-fácil-opencv-con-python/
 
 Video: https://youtu.be/fFom1MR3NHc
 
